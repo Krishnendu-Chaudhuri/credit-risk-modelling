@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Test-set performance comparison (common test set)}
+\label{tab:model_metrics_test}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Model & error & accuracy & auc & brier & tp & fp & tn & fn \\
+\midrule
+Logit & 0.185 & 0.815 & 0.722 & 0.136 & 456 & 390 & 28901 & 6253 \\
+Elastic net & 0.184 & 0.816 & 0.722 & 0.136 & 457 & 381 & 28910 & 6252 \\
+Random forest & 0.185 & 0.815 & 0.720 & 0.137 & 127 & 63 & 29228 & 6582 \\
+Bagging (sklearn) & 0.184 & 0.816 & 0.719 & 0.137 & 466 & 382 & 28909 & 6243 \\
+CART & 0.185 & 0.815 & 0.705 & 0.139 & 376 & 332 & 28959 & 6333 \\
+Bagging (custom) & 0.185 & 0.815 & 0.703 & 0.139 & 195 & 146 & 29145 & 6514 \\
+\bottomrule
+\end{tabular}
+\end{table}

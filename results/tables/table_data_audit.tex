@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Data preparation audit trail}
+\label{tab:data_audit}
+\begin{tabular}{rlrrrrrl}
+\toprule
+Step & Action & Rows & Rows removed & Cols & Cols dropped & Cols added & Notes \\
+\midrule
+1 & Load raw data & 2260701 & NaN & 151 & NaN & NaN & Loaded full CSV from Kaggle \\
+2 & Create issue year + status (drop missing year) & 2260668 & 33 & 154 & 0 & 3 & Define default/status; keep non-missing issue_year \\
+3 & Cohort filter (2012-2015, completed, non-JOINT, key vars) & 786818 & 1473850 & 156 & 0 & 2 & Keep years 2012-2015; completed only; exclude JOINT; require non-missing key vars; add term_60 \\
+4 & Stratified sample (~120k) by (year x default) & 119999 & 666819 & 156 & 0 & 0 & Downsample for compute tractability (stratified) \\
+5 & Drop ID/text/leakage vars & 119999 & 0 & 112 & 44 & 0 & Remove identifiers + leakage + helper/outcome label vars \\
+6 & Feature engineering + factor cleanup & 119999 & 0 & 113 & 0 & 1 & Create fico_avg; convert to factors; lump rare purpose; handle high-missing/near-constant vars \\
+7 & Final modelling table & 119999 & 0 & 31 & 82 & 0 & Keep: default, term_60, issue_year + final predictor shortlist \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Out-of-bag performance summary}
+\label{tab:oob_report}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Number of Trees & OOB error (misclassification) & OOB AUC & OOB Brier \\
+\midrule
+Bagging custom & 80 & 0.185 & 0.705 & 0.139 \\
+Bagging sklearn & 80 & 0.184 & NaN & NaN \\
+Random forest & 300 & 0.185 & NaN & NaN \\
+\bottomrule
+\end{tabular}
+\end{table}

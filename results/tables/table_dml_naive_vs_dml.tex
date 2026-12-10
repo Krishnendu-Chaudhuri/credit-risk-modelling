@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Naive vs DML estimates for two treatments}
+\label{tab:dml_naive_vs_dml}
+\begin{tabular}{lll}
+\toprule
+Treatment & Estimator & Effect (pp) [95% CI] \\
+\midrule
+60-month term (vs 36-month) & Naive diff-in-means & 19.05 [18.36, 19.74] \\
+60-month term (vs 36-month) & DML (elastic net, K-fold) & 62.49 [-5.29, 130.27] \\
+High interest (>= 75th pct) & Naive diff-in-means & 18.63 [17.94, 19.32] \\
+High interest (>= 75th pct) & DML (elastic net, K-fold) & -2.09 [-5.58, 1.39] \\
+\bottomrule
+\end{tabular}
+\end{table}
